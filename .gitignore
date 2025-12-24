@@ -1,0 +1,46 @@
+# =============================
+# Python (cache e build)
+# =============================
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# =============================
+# Virtual Environment
+# =============================
+venv/
+.venv/
+
+# =============================
+# Variáveis de ambiente
+# =============================
+.env
+.env.local
+
+# =============================
+# Logs
+# =============================
+*.log
+logs/
+uvicorn.log
+
+# =============================
+# Ollama (modelos locais - pesados)
+# =============================
+.ollama/
+ollama/models/
+
+# =============================
+# OS / Editor
+# =============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# =============================
+# Node (se frontend crescer)
+# =============================
+node_modules/
