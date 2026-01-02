@@ -16,14 +16,17 @@ async function sendMessage() {
 
   addMessage(text, 'user');
   input.value = '';
-
+  console.log('teste');
   const botDiv = addMessage('Digitando...', 'bot');
 
   try {
-    const response = await fetch('http://127.0.0.1:8000/chat', {
+    const response = await fetch('/chat', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ message: text })
+      
+      
+      
     });
 
     const reader = response.body.getReader();

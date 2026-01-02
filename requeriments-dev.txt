@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+requests
+pydantic
+python-multipart
+langchain
+langchain-chroma
+langchain-ollama
+chromadb
+ollama

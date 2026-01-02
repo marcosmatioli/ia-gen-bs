@@ -1,0 +1,7 @@
+Lembre de atualizar o pip antes de rodar o: pip install -r requirements.txt
+
+python -m pip install --upgrade pip
+
+Problema com cache? Execute o código abaixo:
+
+uvicorn main:app --reload --no-access-log --header "Cache-Control: no-cache"
