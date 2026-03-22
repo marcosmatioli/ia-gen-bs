@@ -89,7 +89,6 @@ backend/
 │   ├── query_expansion.py# Expansão de consultas
 │   ├── retriever.py      # Recuperação no ChromaDB
 │   ├── ingest.py         # Ingestão de documentos
-│   └── financial_rules.py# Regras e cálculos financeiros
 ├── chroma_db/            # Banco de dados vetorial
 ├── docs/                 # Documentos para ingestão
 ├── frontend/             # Interface web

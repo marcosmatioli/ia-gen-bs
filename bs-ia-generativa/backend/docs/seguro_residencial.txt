@@ -1,0 +1,28 @@
+Produto: Seguro Residencial
+Tipo: Seguro Patrimonial
+
+Importância:
+Protege o imóvel, os bens e oferece assistências emergenciais.
+
+Coberturas:
+- Incêndio, raio e explosão
+- Danos elétricos
+- Roubo
+- Vendaval
+- Responsabilidade civil familiar
+
+Assistências:
+- Encanador
+- Eletricista
+- Chaveiro
+
+Preço Estimado:
+Entre R$ 200,00 e R$ 600,00 por ano
+
+Impostos:
+IOF de 7,38%
+
+Promoção Janeiro 2026 (Fictícia):
+- 20% de desconto no valor anual
+- Assistência premium gratuita por 12 meses
+- Danos elétricos incluídos sem custo

@@ -1,0 +1,19 @@
+Produto: Previdência Privada
+Tipo: Planejamento Financeiro
+
+Modalidades:
+- PGBL
+- VGBL
+
+Tributação:
+- Progressiva
+- Regressiva
+
+Objetivos:
+- Aposentadoria
+- Planejamento sucessório
+
+Promoção Janeiro 2026 (Fictícia):
+- Bônus de 5% na primeira contribuição (limitado a R$ 1.000)
+- Taxa de carregamento zero por 6 meses
+- Consultoria financeira gratuita

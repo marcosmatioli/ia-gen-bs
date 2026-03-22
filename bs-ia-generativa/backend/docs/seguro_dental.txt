@@ -1,0 +1,25 @@
+Produto: Seguro Dental
+Tipo: Plano Odontológico
+
+Importância:
+Promove saúde bucal preventiva e reduz custos com tratamentos odontológicos.
+
+Coberturas:
+- Consultas odontológicas
+- Limpeza
+- Restaurações
+- Canal
+- Tratamentos de gengiva
+- Extrações
+- Radiografias
+
+Preço Estimado:
+Entre R$ 45,00 e R$ 100,00 por mês
+
+Impostos:
+Isento de IOF
+
+Promoção Janeiro 2026 (Fictícia):
+- Mensalidades a partir de R$ 39,90 por 3 meses
+- Isenção de carência para procedimentos básicos
+- Limpeza inicial gratuita

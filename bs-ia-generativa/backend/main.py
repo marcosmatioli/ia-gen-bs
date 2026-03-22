@@ -85,3 +85,7 @@ app.mount("/static", StaticFiles(directory="../frontend"), name="static")
 @app.get("/")
 def index():
     return FileResponse("../frontend/index.html")
+
+@app.get("/favicon.ico")
+def favicon():
+    return FileResponse("../img/favicon.ico")

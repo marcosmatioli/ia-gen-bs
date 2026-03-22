@@ -16,7 +16,7 @@ async function sendMessage() {
 
   addMessage(text, 'user');
   input.value = '';
-  console.log('teste');
+
   const botDiv = addMessage('Digitando...', 'bot');
 
   try {
